@@ -1,0 +1,73 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage[margin=0.5in]{geometry}
+\setlist[itemize]{leftmargin=*, noitemsep, topsep=0pt, parsep=0pt}
+\titlespacing{\section}{0pt}{4pt}{4pt}
+\definecolor{accent}{RGB}{0,0,0}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\setlist[itemize]{leftmargin=*, noitemsep, topsep=2pt}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Rohan Kaushik}} \\
+    \vspace{2pt}
+    Software Development Engineer II \\
+    \vspace{2pt}
+    \href{mailto:rohanshoprk@gmail.com}{rohanshoprk@gmail.com} $\cdot$ +91-9427879089 $\cdot$ \href{https://www.linkedin.com/in/rohan-kaushik-30356814b/}{LinkedIn}
+\end{center}
+
+\section*{Summary}
+Backend Engineer with 4+ years of experience in fintech, building and owning distributed systems across payments, investments, and platform infrastructure. Strong focus on event-driven architectures, system design, and reliable backend systems at scale.
+
+\section*{Skills}
+\textbf{Languages \& Frameworks:} Java, Kotlin, TypeScript, Spring Boot, Node.js \\
+\textbf{Databases \& Caching:} PostgreSQL, Redis \\
+\textbf{Messaging \& Tools:} Kafka, AWS SQS, Docker, Terraform, Grafana \\
+\textbf{Cloud (AWS):} ECS, EC2, RDS, ElastiCache, S3, API Gateway, Cognito
+
+\section*{Experience}
+    \vspace{2pt}
+
+\textbf{Jupiter Money} \hfill Aug 2024 -- Present \\
+\textit{SDE 2} \hfill Bengaluru, Karnataka
+\begin{itemize}
+    \item Owned and scaled Digital Gold platform, architecting a vendor-agnostic partner layer (SafeGold, MMTC) with runtime routing and failover, handling 50K+ daily transactions and ₹3Cr+ volume with 200ms latency and high-reliability SLAs.
+    \item Designed mutual fund systems handling onboarding and order orchestration via CAMS/Karvy, and liquid fund auto-sweep (in/out) with instant redemption for scan-and-pay via Axis Bank.
+    \item Designed gold leasing and coin delivery systems, defining investment lifecycle with risk-based jeweller allocation, inventory, fulfillment workflows, and agreement generation/access to manage ₹10Cr+ AUM and support 5K+ monthly deliveries.
+    \item Built and scaled real-time chat-support platform integrating Sprinklr AI \& Freshchat, enabling seamless user-to-bot and agent interactions with secure communication via M2M authentication.
+    \item Led integration of UPI Autopay (Razorpay) for recurring investments and multiple payment rails (NEFT, PPI) for order processing.
+    \item Built Gmail to Freshdesk integration using Google OAuth and email filtering logic to automate ticket creation, updates, and agent routing, improving support turnaround time.
+\end{itemize}
+
+\textbf{MyTeam11} \hfill Mar 2022 -- Jul 2024 \\
+\textit{SDE 1} \hfill Jaipur, Rajasthan
+\begin{itemize}
+    \item Designed and built Wallet service supporting deposits, withdrawals, TDS computation (GST-compliant), and dynamic fee handling for transactions.
+    \item Integrated multiple payment gateways (RBL, EaseBuzz, PayU), ensuring reliable transaction processing and handling payment failures gracefully.
+    \item Built real-time offer systems (bonuses, instant discounts) to drive user engagement and improve conversion.
+    \item Developed team management system with auto-substitution logic and reward distribution (time-bound bonuses, expirations), improving gameplay experience and reducing user complaints.
+\end{itemize}
+
+\textbf{MyTeam11} \hfill Aug 2021 -- Feb 2022 \\
+\textit{Developer Intern} \hfill Jaipur, Rajasthan
+\begin{itemize}
+    \item Contributed to migration from monolith to microservices, assisting in service decomposition and reducing infrastructure costs by 40\%.
+    \item Contributed to backend systems from development to production rollout, working with CI/CD pipelines, observability, and incident readiness practices.
+    \item Assisted in infrastructure automation using Terraform and containerized deployments with Docker.
+\end{itemize}
+
+\section*{Certifications}
+AWS Certified: Solutions Architect – Associate (2023) \\
+Microsoft Certified: Azure AZ-900 (2023)
+
+\section*{Education}
+\textbf{Adani Institute} \hfill Jun 2016 -- Feb 2021 \\
+B.Tech Electrical Engineering \hfill Ahmedabad
+
+\end{document}
