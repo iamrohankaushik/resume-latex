@@ -19,17 +19,17 @@
     \vspace{2pt}
     Software Development Engineer II \\
     \vspace{2pt}
-    \href{mailto:rohanshoprk@gmail.com}{rohanshoprk@gmail.com} $\cdot$ +91-9427879089 $\cdot$ \href{https://www.linkedin.com/in/rohan-kaushik-30356814b/}{LinkedIn}
+    \href{mailto:rohanshoprk@gmail.com}{rohanshoprk@gmail.com} $\cdot$ +91-9427879089 $\cdot$ \href{https://www.linkedin.com/in/rohan-kaushik-30356814b/}{LinkedIn} $\cdot$ \href{https://github.com/rohan-dev-jupiter/}{Github}
 \end{center}
 
 \section*{Summary}
-Backend Engineer with 4+ years of experience in fintech, building and owning distributed systems across payments, investments, and platform infrastructure. Strong focus on event-driven architectures, system design, and reliable backend systems at scale.
+Backend Engineer with 4+ years of experience in fintech, building and owning distributed systems across payments, investments, and platform infrastructure. Strong focus on event-driven architectures, system design, and reliable backend systems at scale, with experience leveraging AI-assisted development tools to improve engineering productivity.
 
 \section*{Skills}
-\textbf{Languages \& Frameworks:} Java, Kotlin, TypeScript, Spring Boot, Node.js \\
-\textbf{Databases \& Caching:} PostgreSQL, Redis \\
-\textbf{Messaging \& Tools:} Kafka, AWS SQS, Docker, Terraform, Grafana \\
-\textbf{Cloud (AWS):} ECS, EC2, RDS, ElastiCache, S3, API Gateway, Cognito
+\textbf{Languages \& Frameworks:} Java, Kotlin, Spring Boot, JavaScript, TypeScript, Node.js \\
+\textbf{Databases \& Messaging:} PostgreSQL, Redis, Kafka, AWS SQS, DynamoDB \\
+\textbf{Cloud \& Infra:} EKS, EC2, Lambda, RDS, ElastiCache, S3, API Gateway, Cognito, Docker, Kubernetes, Terraform \\
+\textbf{Tools \& Observability:} Claude, Cursor, Gemini, Git, Gradle, Grafana, Prometheus, Spinnaker, Swagger
 
 \section*{Experience}
     \vspace{2pt}
@@ -67,7 +67,7 @@ AWS Certified: Solutions Architect – Associate (2023) \\
 Microsoft Certified: Azure AZ-900 (2023)
 
 \section*{Education}
-\textbf{Adani Institute} \hfill Jun 2016 -- Feb 2021 \\
+\textbf{Adani Institute of Engineering} \hfill Jun 2016 -- Feb 2021 \\
 B.Tech Electrical Engineering \hfill Ahmedabad
 
 \end{document}
